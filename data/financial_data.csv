@@ -1,0 +1,72 @@
+date,account,category,type,amount,currency
+2026-01-03,Operating,Client Payments,income,18500,USD
+2026-01-07,Operating,Rent,expense,4200,USD
+2026-01-12,Operating,Payroll,expense,6800,USD
+2026-01-18,Operating,Software,expense,1450,USD
+2026-01-22,Operating,Client Payments,income,9200,USD
+2026-02-02,Operating,Consulting,income,12400,USD
+2026-02-05,Operating,Rent,expense,4200,USD
+2026-02-10,Operating,Payroll,expense,7100,USD
+2026-02-14,Operating,Marketing,expense,1850,USD
+2026-02-19,Operating,Client Payments,income,13800,USD
+2026-02-24,Operating,Travel,expense,970,USD
+2026-03-03,Operating,Consulting,income,15800,USD
+2026-03-06,Operating,Rent,expense,4200,USD
+2026-03-11,Operating,Payroll,expense,7200,USD
+2026-03-17,Operating,Software,expense,1540,USD
+2026-03-21,Operating,Client Payments,income,11200,USD
+2026-03-27,Operating,Marketing,expense,2230,USD
+2026-04-02,Reserve,Interest,income,3100,USD
+2026-04-08,Operating,Consulting,income,17400,USD
+2026-04-10,Operating,Rent,expense,4200,USD
+2026-04-15,Operating,Payroll,expense,7350,USD
+2026-04-22,Operating,Client Payments,income,12100,USD
+2026-04-26,Reserve,Taxes,expense,2800,USD
+2026-05-04,Operating,Consulting,income,19200,USD
+2026-05-09,Operating,Rent,expense,4200,USD
+2026-05-13,Operating,Payroll,expense,7400,USD
+2026-05-18,Operating,Marketing,expense,2600,USD
+2026-05-22,Operating,Client Payments,income,10500,USD
+2026-05-29,Reserve,Interest,income,3300,USD
+2026-06-02,Operating,Consulting,income,20500,USD
+2026-06-07,Operating,Rent,expense,4200,USD
+2026-06-12,Operating,Payroll,expense,7650,USD
+2026-06-16,Operating,Software,expense,1760,USD
+2026-06-23,Operating,Client Payments,income,13200,USD
+2026-06-28,Reserve,Taxes,expense,2950,USD
+2026-07-03,Operating,Consulting,income,21800,USD
+2026-07-08,Operating,Rent,expense,4200,USD
+2026-07-14,Operating,Payroll,expense,7900,USD
+2026-07-19,Operating,Marketing,expense,2850,USD
+2026-07-25,Operating,Client Payments,income,14500,USD
+2026-07-29,Reserve,Interest,income,3450,USD
+2026-08-04,Operating,Consulting,income,22700,USD
+2026-08-09,Operating,Rent,expense,4200,USD
+2026-08-15,Operating,Payroll,expense,8050,USD
+2026-08-21,Operating,Software,expense,1880,USD
+2026-08-27,Operating,Client Payments,income,15100,USD
+2026-08-30,Reserve,Taxes,expense,3100,USD
+2026-09-03,Operating,Consulting,income,23900,USD
+2026-09-08,Operating,Rent,expense,4200,USD
+2026-09-14,Operating,Payroll,expense,8250,USD
+2026-09-20,Operating,Marketing,expense,2950,USD
+2026-09-24,Operating,Client Payments,income,16600,USD
+2026-09-29,Reserve,Interest,income,3600,USD
+2026-10-02,Operating,Consulting,income,24800,USD
+2026-10-08,Operating,Rent,expense,4200,USD
+2026-10-13,Operating,Payroll,expense,8450,USD
+2026-10-19,Operating,Software,expense,1970,USD
+2026-10-24,Operating,Client Payments,income,17400,USD
+2026-10-29,Reserve,Taxes,expense,3250,USD
+2026-11-04,Operating,Consulting,income,26300,USD
+2026-11-09,Operating,Rent,expense,4200,USD
+2026-11-15,Operating,Payroll,expense,8600,USD
+2026-11-21,Operating,Marketing,expense,3100,USD
+2026-11-27,Operating,Client Payments,income,18200,USD
+2026-11-30,Reserve,Interest,income,3750,USD
+2026-12-03,Operating,Consulting,income,27600,USD
+2026-12-08,Operating,Rent,expense,4200,USD
+2026-12-14,Operating,Payroll,expense,8850,USD
+2026-12-18,Operating,Software,expense,2050,USD
+2026-12-22,Operating,Client Payments,income,19300,USD
+2026-12-29,Reserve,Taxes,expense,3400,USD
